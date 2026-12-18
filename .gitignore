@@ -1,0 +1,24 @@
+# Data tweet dan hasil olahan tidak diunggah (privasi dan ketentuan X)
+*.csv
+*.xlsx
+*.xls
+*.parquet
+data/
+output_lda/
+
+# Model hasil training (berukuran besar)
+*.pt
+*.pth
+*.bin
+*.safetensors
+results/
+checkpoints/
+
+# Rahasia
+.env
+*token*.txt
+
+# Lain-lain
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

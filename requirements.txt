@@ -1,0 +1,14 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+torch
+transformers
+accelerate
+datasets
+tqdm
+nltk
+gensim
+pyLDAvis
+Sastrawi
+wordcloud
